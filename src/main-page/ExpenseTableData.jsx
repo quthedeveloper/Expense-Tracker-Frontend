@@ -55,11 +55,11 @@ if (res.status === 200){
 page.map((entry, i)=>{
     return(
         <tr key={entry._id}>
-    <td>{entry.Date}</td>
-    <td>{entry.Description}</td>
-    <td><span className="expense-category category-food">{entry.Category}</span></td>
-    <td className="expense-amount">-{entry.Amount}</td>
-    <td>
+    <td data-label="Date">{entry.Date}</td>
+    <td data-label="Description">{entry.Description}</td>
+    <td data-label="Category"><span className="expense-category category-food">{entry.Category}</span></td>
+    <td className="expense-amount" data-label="Amount">-{entry.Amount}</td>
+    <td data-label="Actions">
         <div className="expense-actions">
             <button className="row-action" title="Delete expense" onClick={()=>{del(entry._id)}}>
                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">

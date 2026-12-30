@@ -304,10 +304,10 @@ function Dashboard() {
                             <tbody>
                                 {recentTx.length > 0 ? recentTx.map((t) => (
                                     <tr key={t._key}>
-                                        <td><strong>{t.name}</strong></td>
-                                        <td className="muted">{t.Date}</td>
-                                        <td><span className="badge badge-green">Successful</span></td>
-                                        <td className={`tx-amount ${t.kind === 'income' ? 'tx-in' : 'tx-out'}`}>
+                                        <td data-label="Name"><strong>{t.name}</strong></td>
+                                        <td className="muted" data-label="Date">{t.Date}</td>
+                                        <td data-label="Status"><span className="badge badge-green">Successful</span></td>
+                                        <td className={`tx-amount ${t.kind === 'income' ? 'tx-in' : 'tx-out'}`} data-label="Amount">
                                             {t.kind === 'income' ? `+$${t.Amount}` : `-$${t.Amount}`}
                                         </td>
                                     </tr>
